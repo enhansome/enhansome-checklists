@@ -72,7 +72,7 @@
                     "open_issues": 2,
                     "owner": "shieldfy",
                     "repo": "API-Security-Checklist",
-                    "stars": 23376,
+                    "stars": 23379,
                     "topics": [
                       "api",
                       "jwt",
@@ -483,7 +483,7 @@
                 "open_issues": 5,
                 "owner": "MacLemon",
                 "repo": "CongressChecklist",
-                "stars": 517,
+                "stars": 518,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:14:38.792Z"
@@ -826,8 +826,8 @@
                 "id": 28694211,
                 "language": "SCSS",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-13T04:12:18Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-02T06:57:55Z",
+                "open_issues": 1,
                 "owner": "WP-Security-Checklist",
                 "repo": "website",
                 "stars": 126,
@@ -922,7 +922,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:39:40.570Z",
+    "last_updated": "2026-12-02T22:04:31.192Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of checklists. Inspired by the awesome list thing.",

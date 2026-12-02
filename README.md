@@ -3,7 +3,7 @@
 > A curated list of checklists
 
 Most of the links in this repository point directly to checklists in markdown format.\
-Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,836 | 🐛 102 | 📅 2026-09-02 list thing. Feel free to [improve](https://github.com/isRuslan/awesome-elm/blob/master/CONTRIBUTION.md) ⭐ 3,697 | 🐛 4 | 📅 2026-07-21 this list.
+Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,542 | 🐛 102 | 📅 2026-09-02 list thing. Feel free to [improve](https://github.com/isRuslan/awesome-elm/blob/master/CONTRIBUTION.md) ⭐ 3,697 | 🐛 4 | 📅 2026-07-21 this list.
 
 ## Table of contents
 
@@ -35,7 +35,7 @@ Checklists related to software development in all its forms.
 
 #### Security
 
-* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,376 | 🐛 2 | 📅 2026-07-21 - Checklist of the most important security countermeasures when designing, testing, and releasing your AP
+* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,379 | 🐛 2 | 📅 2026-07-21 - Checklist of the most important security countermeasures when designing, testing, and releasing your AP
 * [Security checklist](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md) ⭐ 21,107 | 🐛 18 | 📅 2025-08-30 - A practical security guide for web developers
 * [Rails security checklist](https://github.com/eliotsykes/rails-security-checklist) ⭐ 1,361 | 🐛 92 | 🌐 Ruby | 📅 2022-07-17 - Community-driven Rails Security Checklist. Contribute and share your experience
 * [Awesome Security Checklist](https://github.com/mostafahussein/awesome-security-checklist) ⭐ 106 | 🐛 0 | 📅 2016-03-30 - If you're launching a new application and have security in mind, this is a good starting point
@@ -85,7 +85,7 @@ These are additional resources that are in a format similar to a checklist (step
 
 ### Event planning
 
-* [Congress checklist](https://github.com/MacLemon/CongressChecklist) ⭐ 517 | 🐛 5 | 📅 2026-01-08 - A list of things to do, to pack and tips on attending a congress
+* [Congress checklist](https://github.com/MacLemon/CongressChecklist) ⭐ 518 | 🐛 5 | 📅 2026-01-08 - A list of things to do, to pack and tips on attending a congress
 * [Less Obvious Checklist](https://github.com/erikr/lessobviouschecklist) ⭐ 383 | 🐛 6 | 📅 2024-08-09 - A checklist for conference organisers of less obvious things
 
 **[:arrow\_up: back to top](#table-of-contents)**
@@ -104,7 +104,7 @@ These are additional resources that are in a format similar to a checklist (step
 * [Website Launch Checklist](https://github.com/tutsplus/Website-Launch-Checklist-for-Web-Designers/blob/master/launch_checklist.md) ⭐ 139 | 🐛 4 | 📅 2020-10-18 - A list, in no particular order, of a process tutsplus goes through before we launch their sites.
 * [React Native Checklist](https://github.com/harrisrobin/react-native-checklist) ⭐ 130 | 🐛 0 | 📅 2017-11-29 - From idea to app store. A recommended check list for shipping react-native apps.
 * [Site launch checklist](https://github.com/datamade/site-launch-checklist) ⭐ 127 | 🐛 2 | 📅 2026-10-16 -  A checklist of miscellaneous tasks to do before launching a public website.
-* [Wordpress Security Checklist](https://github.com/RafaelFunchal/wordpress-security-checklist/blob/master/items.md) ⭐ 126 | 🐛 0 | 🌐 SCSS | 📅 2026-11-13 - A checklist of actions that you should take to increase the security of your website.
+* [Wordpress Security Checklist](https://github.com/RafaelFunchal/wordpress-security-checklist/blob/master/items.md) ⭐ 126 | 🐛 1 | 🌐 SCSS | 📅 2026-12-02 - A checklist of actions that you should take to increase the security of your website.
 * [React ES5 to ES6 Checklist](https://github.com/cht8687/React-ES5-To-ES6-Checklist) ⭐ 106 | 🐛 1 | 🌐 JavaScript | 📅 2017-01-05 - The missing manual of upgrading ES5 React to ES6+
 * [Fresh New Linux install](https://github.com/jeanleonino/linux-checklist) ⭐ 76 | 🐛 6 | 📅 2016-04-02 - What to install after setting up your fresh new Linux distro
 * [Application Security checklist - Web Application security](https://github.com/iamthefrogy/Application-Security/blob/master/Web-Security/security-assessment-checklist.md) - A checklist will help security analyst/consultants to test their client's web application for security assessment
@@ -158,4 +158,4 @@ related or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
